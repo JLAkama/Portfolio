@@ -94,7 +94,8 @@
             <p>OtakuList est une application web Laravel qui sert de catalogue d'animes et de mangas.</p>
             <ul class="tags small"><li>PHP</li><li>Laravel</li></ul>
             <div class="project-links">
-              <a href="#">Code ↗</a>
+              <a href="https://github.com/JLAkama/Otakulist.git">Code ↗</a>
+              <button type="button" class="details-btn" data-dialog="details-otakulist">Détails +</button>
             </div>
           </div>
         </article>
@@ -107,23 +108,120 @@
             <ul class="tags small"><li>html</li><li>css</li><li>python</li><li>flask</li></ul>
             <div class="project-links">
               <a href="#">Code ↗</a>
+              <button type="button" class="details-btn" data-dialog="details-akmgame">Détails +</button>
             </div>
           </div>
         </article>
 
         <article class="project">
-          <img class="project-thumb" src="img/Naruto.jpeg" alt="Aperçu du projet 3">
+          <img class="project-thumb" src="img/FishingSimulator.png" alt="Aperçu du projet 3">
           <div class="project-body">
-            <h3>Futur Projet</h3>
-            <p>description</p>
-            <ul class="tags small"><li></li><li></li></ul>
+            <h3>FishingSimulator</h3>
+            <p>FishingSimulator est jeu developper sur RobloxStudio ou le but est de pêcher des poissons de plus en plus rare et ainsi gagner en puissance.</p>
+            <ul class="tags small"><li>Lua</li><li>Python</li><li>Roblox Studio</li></ul>
             <div class="project-links">
-              <a href="#">Code ↗</a>
+              <a href="https://github.com/JLAkama/FishingSimulator.git">Code ↗</a>
+              <button type="button" class="details-btn" data-dialog="details-fishingsimulator">Détails +</button>
             </div>
           </div>
         </article>
       </div>
+
+      <article class="project">
+          <img class="project-thumb" src="img/Pacman.png" alt="Aperçu du projet 4">
+          <div class="project-body">
+            <h3>Pacman</h3>
+            <p>Jeu Pac-Man en Java 21 et JavaFX, réalisé pendant un TP d'IHM du BUT Informatique (Université d'Artois).</p>
+            <ul class="tags small"><li>Java/JavaFx</li><li>Gradle</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/JLAkama/Pacman.git">Code ↗</a>
+              <button type="button" class="details-btn" data-dialog="details-pacman">Détails +</button>
+            </div>
+          </div>
+        </article>
     </section>
+
+
+    <!-- ========== DÉTAILS DES PROJETS ==========
+         Une fenêtre <dialog> par projet. L'id doit correspondre
+         au data-dialog du bouton « Détails + » de la carte. -->
+    <dialog class="project-dialog" id="details-otakulist" aria-labelledby="details-otakulist-title">
+      <button type="button" class="dialog-close" aria-label="Fermer">×</button>
+      <img class="dialog-thumb" src="img/otakulist.png" alt="Aperçu d'Otakulist">
+      <div class="dialog-body">
+        <h3 id="details-otakulist-title">Otakulist</h3>
+        <ul class="tags small"><li>PHP</li><li>Laravel</li></ul>
+        <p>OtakuList est une application web Laravel qui sert de catalogue d'animes et de mangas.</p>
+        <h4>Fonctionnalités</h4>
+        <ul class="dialog-list">
+          <li>Catalogue d'animes et de mangas</li>
+          <li>Ajouter, modifier, supprimer des animes et des mangas</li>
+          <li>Ajouter une note et un avis pour chaque oeuvres</li>
+        </ul>
+        <div class="project-links">
+          <a href=" https://github.com/JLAkama/Otakulist.git">Code ↗</a>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="project-dialog" id="details-akmgame" aria-labelledby="details-akmgame-title">
+      <button type="button" class="dialog-close" aria-label="Fermer">×</button>
+      <img class="dialog-thumb" src="img/Naruto.jpeg" alt="Aperçu d'AkmGame">
+      <div class="dialog-body">
+        <h3 id="details-akmgame-title">AkmGame</h3>
+        <ul class="tags small"><li>html</li><li>css</li><li>python</li><li>flask</li></ul>
+        <p>AkmGame est une application web Python Flask qui sert de plateforme pour des petits jeux que je conçois ou reproduis.</p>
+        <h4>Fonctionnalités</h4>
+        <ul class="dialog-list">
+          <li>Plateforme regroupant plusieurs petits jeux</li>
+          <li>Jeux du Osselet</li>
+          <li>Marvel.dle</li>
+          <li>...</li>
+        </ul>
+        <div class="project-links">
+          <a href="#">Code ↗</a>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="project-dialog" id="details-fishingsimulator" aria-labelledby="details-fishingsimulator-title">
+      <button type="button" class="dialog-close" aria-label="Fermer">×</button>
+      <img class="dialog-thumb" src="img/FishingSimulator.png" alt="Aperçu du projet fishingsimulator">
+      <div class="dialog-body">
+                <h3 id="details-fishingsimulator-title">FishingSimulator</h3>
+        <ul class="tags small"><li>html</li><li>css</li><li>python</li><li>flask</li></ul>
+        <p>FishingSimulator est jeu developper sur RobloxStudio ou le but est de pêcher des poissons de plus en plus rare et ainsi gagner en puissance.</p>
+        <h4>Fonctionnalités</h4>
+        <ul class="dialog-list">
+          <li>Pêcher des poissons</li>
+          <li>Tuer des boss</li>
+          <li>Acheter des meilleur items pour evoluer dans le jeu.</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/JLAkama/FishingSimulator.git">Code ↗</a>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="project-dialog" id="details-pacman" aria-labelledby="details-pacman-title">
+      <button type="button" class="dialog-close" aria-label="Fermer">×</button>
+      <img class="dialog-thumb" src="img/Pacman.png" alt="Aperçu de Pacman">
+      <div class="dialog-body">
+        <h3 id="details-pacman-title">Pacman</h3>
+        <ul class="tags small"><li>Java</li><li>Gradle</li></ul>
+        <p>Jeu Pacman développer durant les cours de BUT</p>
+        <h4>Fonctionnalités</h4>
+        <ul class="dialog-list">
+          <li>Deplacement du joueur</li>
+          <li>Deplacement des fantomes</li>
+          <li>Gestion des vies</li>
+          <li>Gestion des score</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/JLAkama/Pacman.git"">Code ↗</a>
+        </div>
+      </div>
+    </dialog>
 
     <!-- ========== CONTACT ========== -->
     <section class="section contact" id="contact">
@@ -141,5 +239,25 @@
     <p>© 2026 Pispisa — Fait en HTML / CSS.</p>
   </footer>
 
+
+  <script>
+    // Ouvre la fenêtre de détails liée au bouton « Détails + »
+    document.querySelectorAll('.details-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.getElementById(btn.dataset.dialog).showModal();
+      });
+    });
+
+    document.querySelectorAll('.project-dialog').forEach(function (dialog) {
+      // Bouton ×
+      dialog.querySelector('.dialog-close').addEventListener('click', function () {
+        dialog.close();
+      });
+      // Clic en dehors de la fenêtre
+      dialog.addEventListener('click', function (e) {
+        if (e.target === dialog) dialog.close();
+      });
+    });
+  </script>
 </body>
 </html>
