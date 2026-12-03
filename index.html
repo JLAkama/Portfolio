@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ton Nom — Développeur</title>
+  <meta name="description" content="Portfolio de Ton Nom, étudiant développeur.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="header">
+    <a href="#accueil" class="logo">tonnom</a>
+    <nav class="nav">
+      <a href="#accueil" class="nav-link active">accueil</a>
+      <a href="#about" class="nav-link">à propos</a>
+      <a href="#projets" class="nav-link">projets</a>
+      <a href="#contact" class="nav-link">contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========== ACCUEIL ========== -->
+    <section class="hero" id="accueil">
+      <div class="hero-text">
+        <ul class="tags">
+          <li>html / css</li>
+          <li>javascript</li>
+          <li>java</li>
+          <li>sql</li>
+        </ul>
+        <h1>
+          Salut, je suis<br>
+          <span class="accent">Ton Nom.</span>
+        </h1>
+        <p class="lead">
+          Étudiant en BUT Informatique, passionné par le développement web
+          et la création d'expériences numériques soignées.
+        </p>
+        <div class="buttons">
+          <a href="#contact" class="btn btn-primary">Me contacter ›</a>
+          <a href="#about" class="btn btn-ghost">En savoir plus</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <!-- Remplace par ton illustration -->
+        <img src="img/hero.png" alt="Illustration de mon portfolio">
+      </div>
+
+      <a href="#about" class="scroll-hint">
+        Défiler pour découvrir
+        <span class="arrow">▾</span>
+      </a>
+    </section>
+
+    <!-- ========== À PROPOS ========== -->
+    <section class="section" id="about">
+      <h2 class="section-title"><span class="accent">01.</span> À propos</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Je m'appelle <strong>Ton Nom</strong>, étudiant en 2e année de BUT Informatique.
+            J'aime transformer des idées en sites et applications concrets,
+            du design jusqu'à la base de données.
+          </p>
+          <p>
+            Je recherche actuellement un <strong>stage / une alternance</strong>
+            pour continuer à progresser sur des projets réels.
+          </p>
+        </div>
+        <div class="skills">
+          <div class="skill-card">
+            <h3>Front-end</h3>
+            <p>HTML, CSS, JavaScript, responsive design</p>
+          </div>
+          <div class="skill-card">
+            <h3>Back-end</h3>
+            <p>Java, PHP, SQL, API REST</p>
+          </div>
+          <div class="skill-card">
+            <h3>Système</h3>
+            <p>C, Linux, programmation système</p>
+          </div>
+          <div class="skill-card">
+            <h3>Outils</h3>
+            <p>Git, VS Code, Figma</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJETS ========== -->
+    <section class="section" id="projets">
+      <h2 class="section-title"><span class="accent">02.</span> Projets</h2>
+      <div class="projects">
+        <article class="project">
+          <img class="project-thumb" src="img/projet1.png" alt="Aperçu du projet 1">
+          <div class="project-body">
+            <h3>Nom du projet 1</h3>
+            <p>Courte description : ce que fait le projet et ce que tu as appris.</p>
+            <ul class="tags small"><li>java</li><li>sql</li></ul>
+            <div class="project-links">
+              <a href="#">Code ↗</a>
+              <a href="#">Démo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <img class="project-thumb" src="img/projet2.png" alt="Aperçu du projet 2">
+          <div class="project-body">
+            <h3>Nom du projet 2</h3>
+            <p>Courte description : ce que fait le projet et ce que tu as appris.</p>
+            <ul class="tags small"><li>html</li><li>css</li><li>js</li></ul>
+            <div class="project-links">
+              <a href="#">Code ↗</a>
+              <a href="#">Démo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <img class="project-thumb" src="img/projet3.png" alt="Aperçu du projet 3">
+          <div class="project-body">
+            <h3>Nom du projet 3</h3>
+            <p>Courte description : ce que fait le projet et ce que tu as appris.</p>
+            <ul class="tags small"><li>c</li><li>linux</li></ul>
+            <div class="project-links">
+              <a href="#">Code ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section contact" id="contact">
+      <h2 class="section-title"><span class="accent">03.</span> Contact</h2>
+      <p class="lead">Une opportunité de stage, une question ou juste envie d'échanger ? Écris-moi !</p>
+      <div class="buttons">
+        <a href="mailto:ton.email@exemple.com" class="btn btn-primary">Envoyer un email</a>
+        <a href="https://github.com/" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Ton Nom — Fait main en HTML / CSS.</p>
+  </footer>
+
+</body>
+</html>
