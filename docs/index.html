@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/devicon.min.css">
   <link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
@@ -80,7 +80,6 @@
               <li><i class="devicon-php-plain"></i>PHP</li>
               <li><i class="devicon-html5-plain"></i>HTML5</li>
               <li><i class="devicon-css3-plain"></i>CSS3</li>
-              <li><i class="devicon-javascript-plain"></i>JavaScript</li>
             </ul>
           </div>
 
@@ -119,6 +118,7 @@
               <li><i class="devicon-gitlab-plain"></i>GitLab</li>
               <li><i class="devicon-vscode-plain"></i>VS Code</li>
               <li><i class="devicon-jetbrains-plain"></i>IDE Jetbrain (Idea, PhpStorm, PyCharm)</li>
+              <li><i class="devicon-claude-plain"></i>Claude</li>
             </ul>
           </div>
         </div>
@@ -166,9 +166,8 @@
             </div>
           </div>
         </article>
-      </div>
 
-      <article class="project">
+        <article class="project">
           <img class="project-thumb" src="img/Pacman.png" alt="Aperçu du projet 4">
           <div class="project-body">
             <h3>Pacman</h3>
@@ -180,6 +179,20 @@
             </div>
           </div>
         </article>
+
+        <article class="project">
+          <img class="project-thumb" src="img/Naruto.jpeg" alt="Aperçu de FractaLens">
+          <div class="project-body">
+            <h3>FractaLens</h3>
+            <p>Génerateur d'image fractal développé en Java.</p>
+            <ul class="tags small"><li>Java</li><li>Gradle</li><li>Patron de conception</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/JLAkama/Fractalens.git">Code ↗</a>
+              <button type="button" class="details-btn" data-dialog="details-fractalens">Détails +</button>
+            </div>
+          </div>
+        </article>
+      </div>
     </section>
 
 
@@ -260,6 +273,24 @@
         </ul>
         <div class="project-links">
           <a href="https://github.com/JLAkama/Pacman.git"">Code ↗</a>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="project-dialog" id="details-fractalens" aria-labelledby="details-fractalens-title">
+      <button type="button" class="dialog-close" aria-label="Fermer">×</button>
+      <img class="dialog-thumb" src="img/Naruto.jpeg" alt="Aperçu de fractalens">
+      <div class="dialog-body">
+        <h3 id="details-fractalens-title">FractaLens</h3>
+        <ul class="tags small"><li>Java</li><li>Patron de conception</li></ul>
+        <p>Génerateur d'image fractal développé en Java.</p>
+        <h4>Fonctionnalités</h4>
+        <ul class="dialog-list">
+          <li>Géneration d'image</li>
+          <li>Patron de conception</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/JLAkama/Fractalens.git">Code ↗</a>
         </div>
       </div>
     </dialog>
